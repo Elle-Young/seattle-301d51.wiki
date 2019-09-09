@@ -24,19 +24,18 @@ We want the scope of variables to be as small as possible.
 Remember that CONST stays the same or constant. (immutable)
 
 Arrow functions: how to write dry and one line functions 
+        Function sum(a, b) {
+		Var sum1 = a + b;
+		Return sum1;
+	}
 
-* 	Function sum(a, b) {
-* 		Var sum1 = a + b;
-* 		Return sum1;
-* 	}
 
 Turns into 
 
-*       Var sum = (a, b) => {
-* 	        Var sum1 = a + b;
-* 		Return sum1;
-*       }
-
+Var sum = (a, b) => {
+		Var sum1 = a + b;
+		Return sum1;
+}
 
 
 “THIS” in a constructor function refers to the instance of an object. This is untrue in arrow functions. 
