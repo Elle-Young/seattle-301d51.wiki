@@ -19,13 +19,13 @@ Steps of whiteboarding
 # smacss notes
 your @media query is ADDING css styles to your default. There is no need to restate information in a media query. 
 
-# Select an attribute of a tag:
+# Selecting an attribute of a tag:
 
-<a href='google.com'></a>
+...<a href='google.com'></a>...
 
 _becomes this in css files:_
 
-a[href='google.com] {}
+...a[href='google.com] {}...
 
 
 # Jquery
@@ -56,6 +56,7 @@ Developers use data-anything to create specific identification to html elements,
 # Setters and Getters
 
 Setter = sets a value $('li).text('I am new text') //this is SETTING new text in the li
+
 Getter = gets a value $('li').text() //this is empty so it gets
 
 # Events
