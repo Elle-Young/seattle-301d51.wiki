@@ -16,13 +16,13 @@ Steps of whiteboarding
 7. efficiency (how to make this better)(BIGO)
 
 
-#smacss notes
+# smacss notes
 your @media query is ADDING css styles to your default. There is no need to restate information in a media query. 
 
-#Select an attribute of a tag:
+# Select an attribute of a tag:
 
 <a href='google.com'></a>
 
-becomes this in css files:
+_becomes this in css files:_
 
 a[href='google.com] {}
