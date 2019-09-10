@@ -51,7 +51,7 @@ add data-anything='whatever-you-want' to any tag and select that attribute using
 <li data-favoriteFood='cherries'>Cherries</li> ././. $('li[data-favoriteFood="cherries"]')
 <li data-favoriteFood='Thai'>Thai</li> ././. $('li[data-favoriteFood="Thai"]')
 
-Developers use data-anything to create specific identification to html elements, creating attributes for html tags. 
+Developers use data-anything to create specific identification to html elements, creating attributes for html tags. Think of this as a class selector in CSS 
 
 # Setters and Getters
 
@@ -69,3 +69,11 @@ $.get('//where//') // $.get('https://google.com') // $.get('/path/to/file/')
 You must have a server running in order to use AJAX. 
 
 $.get('/filepath', (data) => {//do something}, json);
+
+# JQUERY THIS
+'this' is the event target!
+
+$'li').on('click', function(){ //this is an anon callback
+   $(this).fadeout(750);
+}
+
