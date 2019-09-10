@@ -26,3 +26,46 @@ your @media query is ADDING css styles to your default. There is no need to rest
 _becomes this in css files:_
 
 a[href='google.com] {}
+
+
+# Jquery
+
+$('//this is your selector//')
+
+$(div) = selecting ALL divs
+$('div')[0] = selects only the first div
+$('.small') = selects all elements with class of small and returns them as an arr
+$('#big') = selects the element with ID of big
+$('div p') = selects all p tags that ar descendants of div.
+
+$('a[herf="google.com"]') = selects only anchor tags with an href attribute that links to google. 
+
+$("select[name='username']") = selects only the tags with a name attribute of 'username'
+
+"Select the second li on your page"
+-$('li:nth-child(2)') //this will list ALL of the 2nd li children//
+
+
+add data-anything='whatever-you-want' to any tag and select that attribute using the data-anything tab. 
+
+<li data-favoriteFood='cherries'>Cherries</li> ././. $('li[data-favoriteFood="cherries"]')
+<li data-favoriteFood='Thai'>Thai</li> ././. $('li[data-favoriteFood="Thai"]')
+
+Developers use data-anything to create specific identification to html elements, creating attributes for html tags. 
+
+# Setters and Getters
+
+Setter = sets a value $('li).text('I am new text') //this is SETTING new text in the li
+Getter = gets a value $('li').text() //this is empty so it gets
+
+# Events
+
+# Delegation
+$('parent').on('event', 'child', callback)
+
+# AJAX calls
+$.get('//where//') // $.get('https://google.com') // $.get('/path/to/file/')
+
+You must have a server running in order to use AJAX. 
+
+$.get('/filepath', (data) => {//do something}, json);
