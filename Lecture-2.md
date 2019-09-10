@@ -21,7 +21,7 @@ your @media query is ADDING css styles to your default. There is no need to rest
 
 # Selecting an attribute of a tag:
 
-...<a href='google.com'></a>...
+...< a href='google.com'> < /a >...
 
 _becomes this in css files:_
 
