@@ -19,11 +19,15 @@ Today we will learn about handlebars
 # handlebars
 http://tryhandlebarsjs.com/
 https://handlebarsjs.com/
+
 -this is a templating library. 
+
 -Handlebars: {{}}
+
 -remember to put your handlebar script tag after your jquery tag
 
 
+### {{{...}}} - This is used when your object property has any HTML tags inside of it. Three handlebars will allow the program to recognize this and render as normal, instead of rendering everything, including the <tag></tag>. 
 
 
 
