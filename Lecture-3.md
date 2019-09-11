@@ -1,44 +1,29 @@
-app.js 
+# flexbox
 
-# filter horns
+order is set to 0 at default
 
-Image.prototype.render = funtction (){
-//make a div
-  let $templateClone = $('<div></div>');
-//fill that div with the html of the photo template. 
+setting order moves the highest value to the bottom of the 'order' (the bottom of the list, and so rendered last).
 
-  $templateClone.html($('#photo-template').html());
-  $templateClone.find('h2').text(this.title);
-  $templateClone.find('img').attr('src', this.image_url);
-  //same for the <p> tag
-  $templateClone.attr('class', this.keyword); //yes this is a css class!
-}
+ex: left:0, main:0, right:1. will place items left:left, main:main, and right:right. (rather than right being the first div and rendered on the left)
 
-const populateFilter = () => {
-  let filterKeywords = [];
-  allImages.foreach(image => {
-    if(!filterKeywords.includes(image.keyword)){
-      filterKeywords.push(image.keyword);
-    }
+# templating
 
-})
-//sort alphabetically
-filterKeywords.sort();
-filterKeywords.forEach(keyword => {
-  let ootionTag= `<option value="${keyword}"</option>`
-  $('select').append(optionTag);
-  });
-}
+Our first step was to retrieve JSON data from the JSON file using a JS file. 
 
-const handleFilter = () => {
-  $('select').on('change', function() {
-    //find the value of the thing that was changed
-    let selected = $(this).val();
+Our second step is grabbing a hardcoded template
 
-    //as long as it wasn't default 
-    if(selected !== 'default'){
-      $('div').hide();
-      $(`div.${selected}`).fadeIn();
-      }
-    })
-}
+Third, we then create multiple templates to be rendered on the browser. 
+
+Today we will learn about handlebars
+
+# handlebars
+http://tryhandlebarsjs.com/
+https://handlebarsjs.com/
+-this is a templating library. 
+-Handlebars: {{}}
+-remember to put your handlebar script tag after your jquery tag
+
+
+
+
+
