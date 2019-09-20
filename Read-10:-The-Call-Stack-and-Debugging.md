@@ -1,5 +1,7 @@
 # Last In, First Out
 
+The final function called, will be the final function added to the call stack. Once executed (or attended to), the call is removed from the stack. 
+
 'Manage function invocation (call): The call stack maintains a record of the position of each stack frame. It knows the next function to be executed (and will remove it after execution). This is what makes code execution in JavaScript synchronous.
 
 Think of yourself standing on a queue, in a grocery store cash point. You can only be attended to after the person in front of you have been attended to. That’s synchronous.
