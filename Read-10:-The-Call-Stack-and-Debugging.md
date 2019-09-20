@@ -28,4 +28,6 @@ secondFunction();
 function callMyself(){  callMyself();}callMyself();
 ```
 # SOURCES
-<https://www.freecodecamp.org/news/understanding-the-javascript-call-stack-861e41ae61d4/>
+
+<https://codeburst.io/javascript-error-messages-debugging-d23f84f0ae7c> *ERROR REFERENCES AND DEBUGGING
+<https://www.freecodecamp.org/news/understanding-the-javascript-call-stack-861e41ae61d4/> *GREAT CALLSTACK REFERENCE
