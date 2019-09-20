@@ -8,6 +8,7 @@ This is what we mean by “manage function invocation”.'
 
 
 ## This code block represents a satisfied call stack with no errors. 
+
 ```function firstFunction(){ 
 console.log("Hello from firstFunction");
 }
@@ -18,6 +19,5 @@ irstFunction(); console.log("The end from secondFunction");
 
 secondFunction();```
 
-#
-
+# SOURCES
 <https://www.freecodecamp.org/news/understanding-the-javascript-call-stack-861e41ae61d4/>
