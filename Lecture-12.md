@@ -35,3 +35,6 @@ client.query(sql, values){
 } .catch{}
 
 ```
+redirect instead of rendering, for usability 
+
+//look through demo code to finish notes
