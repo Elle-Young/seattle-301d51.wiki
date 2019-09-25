@@ -1,18 +1,21 @@
 There are three ways to send things to the server
 
 request.query
+, 
 request.body
 
 and 
+
 request.params!
 
-uses the unique ID 
+request.prams uses the unique ID of an object
 ```
 index.ejs: <a href='/page/unique_id/>
 ```
 ex: myfavoriteanimals.com/cats/cat_1
 
 with ejs: //this changes 'View Details' into an active link that uses unigueId
+
 
 ```
 <a href="/page/<%= uniqueID %>"/> View Details </a>
