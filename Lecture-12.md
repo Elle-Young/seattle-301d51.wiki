@@ -8,13 +8,13 @@ and
 
 request.params!
 
-request.prams uses the unique ID of an object
+request.prams uses the unique ID of an object to create a unique route. 
 ```
 index.ejs: <a href='/page/unique_id/>
 ```
 ex: myfavoriteanimals.com/cats/cat_1
 
-with ejs: //this changes 'View Details' into an active link that uses unigueId
+with ejs: //this changes 'View Details' into an active link that uses uniqueId
 
 
 ```
